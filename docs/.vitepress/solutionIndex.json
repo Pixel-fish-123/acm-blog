@@ -15,6 +15,72 @@
     "source": "https://atcoder.jp/contests/agc028/tasks/agc028_b"
   },
   {
+    "title": "B Galaxy of Stars in a Dream 题解",
+    "id": "B",
+    "category": "ccpc2026_provincal_contest_jiangsu_province",
+    "link": "/solutions/ccpc2026_provincal_contest_jiangsu_province/B_solution",
+    "summary": "给定非负整数 x，选出三个非负整数 a,b,c，满足 ab+c=x。求 的最小值。 共有 T 组数据， ， 。 算法类型 ：枚举、数学。 交换 a,b 不影响答...",
+    "date": "2026-12-03",
+    "tags": [
+      "枚举",
+      "数学"
+    ],
+    "source": "https://codeforces.com/gym/106550/problem/B"
+  },
+  {
+    "title": "F Counting 题解",
+    "id": "F",
+    "category": "ccpc2026_provincal_contest_jiangsu_province",
+    "link": "/solutions/ccpc2026_provincal_contest_jiangsu_province/F_solution",
+    "summary": "有一个未知的非负整数数组 a 和一个未知的正整数 m。给定长度为 n 的数组 b，已知 。求所有满足条件的 a 的 一共能取多少个不同的值。 是数组中没有出现的...",
+    "date": "2026-12-03",
+    "tags": [
+      "同余",
+      "排序"
+    ],
+    "source": "https://codeforces.com/gym/106550/problem/F"
+  },
+  {
+    "title": "L Two-Player Game 题解",
+    "id": "L",
+    "category": "ccpc2026_provincal_contest_jiangsu_province",
+    "link": "/solutions/ccpc2026_provincal_contest_jiangsu_province/L_solution",
+    "summary": "给定一个长度为 n 的正整数数组。Insight 先手，双方轮流操作。每次选择一个满足 a i 0 的下标 i，先把其他元素更新成 ，再把 a i 减 1。轮到...",
+    "date": "2026-12-03",
+    "tags": [
+      "博弈论",
+      "排序"
+    ],
+    "source": "https://codeforces.com/gym/106550/problem/L"
+  },
+  {
+    "title": "E 随机过程 题解",
+    "id": "E",
+    "category": "ccpc_2024_online",
+    "link": "/solutions/ccpc_2024_online/E_solution",
+    "summary": "独立随机生成 n 个长为 m 的字符串，每个位置都从 26 个小写字母中等概率选取。将这些字符串插入字典树后，求节点数的最大值和期望，根节点也计入。两个答案都对...",
+    "date": "2026-12-03",
+    "tags": [
+      "概率期望",
+      "Trie",
+      "乘法逆元"
+    ],
+    "source": "https://qoj.ac/problem/14526"
+  },
+  {
+    "title": "J 找最小 题解",
+    "id": "J",
+    "category": "ccpc_2024_online",
+    "link": "/solutions/ccpc_2024_online/J_solution",
+    "summary": "给定两个长度为 n 的序列 a,b，可以任意次交换对应位置的 a i,b i。设 f(A) 为序列 A 中所有元素的按位异或和，求交换后 的最小值。 共有 T ...",
+    "date": "2026-12-03",
+    "tags": [
+      "线性基",
+      "贪心"
+    ],
+    "source": "https://qoj.ac/problem/14531"
+  },
+  {
     "title": "G 直径与最大独立集 题解",
     "id": "G",
     "category": "CCPC 2025 邀请赛（郑州）",
@@ -505,6 +571,20 @@
     "source": "https://codeforces.com/gym/104012/problem/E"
   },
   {
+    "title": "gym104146E Experiment - Anubis Edition! 题解",
+    "id": "gym104146E",
+    "category": "Codeforces",
+    "link": "/solutions/codeforces/gym104146E_solution",
+    "summary": "这是交互计分题。先选出至多 15 根已知整数重量的羽毛，并声明正整数上限 M；羽毛重量和 M 均不能超过 10^8。接下来裁判至多给出 100 颗心脏，每次可把...",
+    "date": "2026-12-03",
+    "tags": [
+      "交互",
+      "构造",
+      "二分"
+    ],
+    "source": "https://codeforces.com/gym/104146/problem/E"
+  },
+  {
     "title": "gym104333A Convolution XOR SUM 题解",
     "id": "gym104333A",
     "category": "Codeforces",
@@ -550,13 +630,11 @@
     "id": "gym105109D",
     "category": "Codeforces",
     "link": "/solutions/codeforces/gym105109D_solution",
-    "summary": "Michael 已知歌手前 n 天每天发布的唱片数 ，并用 来估计第 x 天的唱片数。给定 n, k 与 ，求 。 数据范围： ， ， 。 算法类型 ：矩阵 +...",
+    "summary": "已知前 n 天每天发布的唱片数 。从第 n+1 天开始，把最近 n 天的唱片数分别乘方，再相乘： 每个位置的指数始终是输入给出的 。求第 k 天的唱片数 f(k...",
     "date": "2026-09-25",
     "tags": [
       "矩阵快速幂",
-      "乘法逆元",
-      "数论",
-      "矩阵"
+      "数论"
     ],
     "source": "https://codeforces.com/gym/105109/problem/D"
   },
@@ -640,6 +718,19 @@
       "排序"
     ],
     "source": "https://codeforces.com/gym/106356/problem/H"
+  },
+  {
+    "title": "gym106368A Forgetful Shustrik and the Remote Control 题解",
+    "id": "gym106368A",
+    "category": "Codeforces",
+    "link": "/solutions/codeforces/gym106368A_solution",
+    "summary": "计算器上的初始整数为 A。每一步可对当前值执行加 M、减 M、乘 M，或取模 M（得到 [0,M-1] 内的余数）。要求用最少的操作，使最终值模 N 等于 B。...",
+    "date": "2026-12-03",
+    "tags": [
+      "BFS",
+      "同余"
+    ],
+    "source": "https://codeforces.com/gym/106368/problem/A"
   },
   {
     "title": "gym106565B 排考场 题解",
@@ -1017,6 +1108,48 @@
       "贪心"
     ],
     "source": "https://codeforces.com/gym/106825/problem/D"
+  },
+  {
+    "title": "gym106849C Clumsy Courier 题解",
+    "id": "gym106849C",
+    "category": "Codeforces",
+    "link": "/solutions/codeforces/gym106849C_solution",
+    "summary": "在 R 行 C 列的网格上，从 (1,1) 走到 (R,C)。每步向上下左右之一移动一格，不能越界，可以重复经过任意格子。要求恰好向上走 U 步、向左走 L 步...",
+    "date": "2026-12-03",
+    "tags": [
+      "计数DP",
+      "组合数学",
+      "乘法逆元"
+    ],
+    "source": "https://codeforces.com/gym/106849/problem/C"
+  },
+  {
+    "title": "gym106849I Imprecise Location 题解",
+    "id": "gym106849I",
+    "category": "Codeforces",
+    "link": "/solutions/codeforces/gym106849I_solution",
+    "summary": "有 N 个轴对齐矩形。任意两个矩形要么严格包含，要么互不相交，边界不会接触或交叉。每个询问给定 (X,Y,R)，表示由 (X-R,Y-R) 和 (X+R,Y+R...",
+    "date": "2026-12-03",
+    "tags": [
+      "扫描线",
+      "线段树",
+      "倍增",
+      "离散化"
+    ],
+    "source": "https://codeforces.com/gym/106849/problem/I"
+  },
+  {
+    "title": "gym106849L Lookout Towers 题解",
+    "id": "gym106849L",
+    "category": "Codeforces",
+    "link": "/solutions/codeforces/gym106849L_solution",
+    "summary": "给定一棵有 N 个点的树，部分点设有瞭望塔，且至少有两座塔。求两座不同瞭望塔之间的最短距离，以及恰好达到这个距离的无序塔对数量。距离按路径经过的边数计算， 。 ...",
+    "date": "2026-12-03",
+    "tags": [
+      "树形DP",
+      "DFS"
+    ],
+    "source": "https://codeforces.com/gym/106849/problem/L"
   },
   {
     "title": "1 线段重合 题解",
