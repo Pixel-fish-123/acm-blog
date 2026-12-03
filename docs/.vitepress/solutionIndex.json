@@ -17,7 +17,7 @@
   {
     "title": "B Galaxy of Stars in a Dream 题解",
     "id": "B",
-    "category": "ccpc2026_provincal_contest_jiangsu_province",
+    "category": "CCPC 2026（江苏省赛）",
     "link": "/solutions/ccpc2026_provincal_contest_jiangsu_province/B_solution",
     "summary": "给定非负整数 x，选出三个非负整数 a,b,c，满足 ab+c=x。求 的最小值。 共有 T 组数据， ， 。 算法类型 ：枚举、数学。 交换 a,b 不影响答...",
     "date": "2026-12-03",
@@ -30,7 +30,7 @@
   {
     "title": "F Counting 题解",
     "id": "F",
-    "category": "ccpc2026_provincal_contest_jiangsu_province",
+    "category": "CCPC 2026（江苏省赛）",
     "link": "/solutions/ccpc2026_provincal_contest_jiangsu_province/F_solution",
     "summary": "有一个未知的非负整数数组 a 和一个未知的正整数 m。给定长度为 n 的数组 b，已知 。求所有满足条件的 a 的 一共能取多少个不同的值。 是数组中没有出现的...",
     "date": "2026-12-03",
@@ -43,7 +43,7 @@
   {
     "title": "L Two-Player Game 题解",
     "id": "L",
-    "category": "ccpc2026_provincal_contest_jiangsu_province",
+    "category": "CCPC 2026（江苏省赛）",
     "link": "/solutions/ccpc2026_provincal_contest_jiangsu_province/L_solution",
     "summary": "给定一个长度为 n 的正整数数组。Insight 先手，双方轮流操作。每次选择一个满足 a i 0 的下标 i，先把其他元素更新成 ，再把 a i 减 1。轮到...",
     "date": "2026-12-03",
@@ -56,7 +56,7 @@
   {
     "title": "E 随机过程 题解",
     "id": "E",
-    "category": "ccpc_2024_online",
+    "category": "CCPC 2024 网络赛",
     "link": "/solutions/ccpc_2024_online/E_solution",
     "summary": "独立随机生成 n 个长为 m 的字符串，每个位置都从 26 个小写字母中等概率选取。将这些字符串插入字典树后，求节点数的最大值和期望，根节点也计入。两个答案都对...",
     "date": "2026-12-03",
@@ -70,7 +70,7 @@
   {
     "title": "J 找最小 题解",
     "id": "J",
-    "category": "ccpc_2024_online",
+    "category": "CCPC 2024 网络赛",
     "link": "/solutions/ccpc_2024_online/J_solution",
     "summary": "给定两个长度为 n 的序列 a,b，可以任意次交换对应位置的 a i,b i。设 f(A) 为序列 A 中所有元素的按位异或和，求交换后 的最小值。 共有 T ...",
     "date": "2026-12-03",

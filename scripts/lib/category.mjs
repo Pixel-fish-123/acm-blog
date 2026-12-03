@@ -4,6 +4,8 @@ export function categoryName(dir) {
   if (dir === 'greedy_tuition') return '贪心入门'
   if (dir === 'original_problems') return '原创题'
   if (dir === 'useful_maths_conclusions') return '好用的数学结论'
+  if (dir === 'ccpc2026_provincal_contest_jiangsu_province') return 'CCPC 2026（江苏省赛）'
+  if (dir === 'ccpc_2024_online') return 'CCPC 2024 网络赛'
   const m = dir.match(/^nowcoder_summer_holiday_competition(\d*)$/)
   if (m) return `2026牛客暑假多校联赛（第${m[1] || '1'}场）`
   if (dir.startsWith('nowcoder')) return '牛客' + dir.replace(/^nowcoder_?/, '')
